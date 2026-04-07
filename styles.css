@@ -1,10 +1,21 @@
 @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 
+:root {
+  --color-primary: #1992D4;
+  --color-primary-light: #47B3EE;
+  --color-secondary: #FFCE47;
+  --color-bg: #E2E8F0;
+  --color-surface: #FFFFFF;
+  --color-shadow: #000000;
+  --color-desc: #5A5A5A;
+  --font-body: "Roboto", Verdana, Geneva, Tahoma, Arial, Helvetica, sans-serif;
+}
+
 * {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
-  font-family: "Roboto", Verdana, Geneva, Tahoma, Arial, Helvetica, sans-serif;
+  font-family: var(--font-body);
 }
 
 ul li {
@@ -27,9 +38,9 @@ input {
 }
 
 .sidebar {
-  background: #1992D4;
+  background: var(--color-primary);
+  color: var(--color-surface);
   grid-row: 1 / 3;
-  color: white;
   font-weight: bold;
   padding: 24px;
   display: grid;
@@ -38,7 +49,7 @@ input {
 }
 
 .container svg {
-  color: white;
+  color: var(--color-surface);
   width: 1.4em;
   height: auto;
 }
@@ -73,10 +84,10 @@ input {
 }
 
 .header {
-  background: white;
+  background: var(--color-surface);
   display: grid;
   padding: 1em 3em;
-  box-shadow: 0px 5px 4px -4px black;
+  box-shadow: 0px 5px 4px -4px var(--color-shadow);
   gap: 2em;
 }
 
@@ -108,14 +119,14 @@ input {
   height: 30px;
   width: 750px;
   border: none;
-  background: #E2E8F0;
+  background: var(--color-bg);
   border-radius: 20px;
   padding: 15px;
   outline: none;
 }
 
 .search input:focus {
-  border: 2px solid #47b3ee;
+  border: 2px solid var(--color-primary-light);
 }
 
 .user-profile {
@@ -166,19 +177,19 @@ input {
   border-radius: 30px;
   border: none;
   cursor: pointer;
-  background-color: #1992D4;
-  color: white;
+  background-color: var(--color-primary);
+  color: var(--color-surface);
   font-weight: bold;
 }
 
 .buttons button:hover {
-  background-color: #47b3ee;
+  background-color: var(--color-primary-light);
 }
 
 .main-content {
   display: grid;
   grid-template-columns: 2fr 1fr;
-  background: #E2E8F0;
+  background: var(--color-bg);
   padding: 20px;
   gap: 20px;
 }
@@ -200,13 +211,13 @@ input {
 }
 
 .card {
-  background-color: white;
+  background-color: var(--color-surface);
   padding: 30px 20px;
   display: grid;
   gap: 20px;
-  box-shadow: 2px 2px 4px -2px black;
+  box-shadow: 2px 2px 4px -2px var(--color-shadow);
   border-radius: 10px;
-  border-left: 0.6em solid #ffce47;
+  border-left: 0.6em solid var(--color-secondary);
   line-height: 1.3em;
 }
 
@@ -216,7 +227,7 @@ input {
 }
 
 .card-desc {
-  color: rgb(90, 90, 90);
+  color: var(--color-desc);
 }
 
 .card-actions {
@@ -232,19 +243,19 @@ input {
 }
 
 .announcement-container {
-  background-color: white;
+  background-color: var(--color-surface);
   padding: 20px 40px;
   border-radius: 10px;
-  box-shadow: 2px 2px 4px -2px black;
+  box-shadow: 2px 2px 4px -2px var(--color-shadow);
   display: grid;
   gap: 20px;
 }
 
 .trending-container {
-  background-color: white;
+  background-color: var(--color-surface);
   padding: 20px 40px;
   border-radius: 10px;
-  box-shadow: 2px 2px 4px -2px black;
+  box-shadow: 2px 2px 4px -2px var(--color-shadow);
   display: grid;
   gap: 20px;
 }
